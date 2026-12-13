@@ -1,0 +1,10 @@
+{
+  "name": "Hán Ngữ Thông Minh (Smart Chinese)",
+  "description": "Ứng dụng học tiếng Trung cơ bản (Phồn thể & Giản thể) theo lộ trình HSK và phiên dịch song ngữ AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
